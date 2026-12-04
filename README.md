@@ -148,6 +148,7 @@ Here the codes that I practice and solved problems in different online judge.
 | [0856-score-of-parentheses](https://github.com/NirobDas29/practice-problems_leetcode/tree/master/0856-score-of-parentheses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/NirobDas29/practice-problems_leetcode/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1021-remove-outermost-parentheses](https://github.com/NirobDas29/practice-problems/tree/master/1021-remove-outermost-parentheses) |
+| [1047-remove-all-adjacent-duplicates-in-string](https://github.com/NirobDas29/practice-problems_leetcode/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/NirobDas29/practice-problems_leetcode/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/NirobDas29/practice-problems_leetcode/tree/master/3884-first-matching-character-from-both-ends) |
 ## Recursion
@@ -205,6 +206,7 @@ Here the codes that I practice and solved problems in different online judge.
 | [0856-score-of-parentheses](https://github.com/NirobDas29/practice-problems_leetcode/tree/master/0856-score-of-parentheses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/NirobDas29/practice-problems_leetcode/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1021-remove-outermost-parentheses](https://github.com/NirobDas29/practice-problems/tree/master/1021-remove-outermost-parentheses) |
+| [1047-remove-all-adjacent-duplicates-in-string](https://github.com/NirobDas29/practice-problems_leetcode/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 ## Bracket Sequences
 |  |
 | ------- |
