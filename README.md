@@ -92,6 +92,7 @@ Here the codes that I practice and solved problems in different online judge.
 | [0633-sum-of-square-numbers](https://github.com/NirobDas29/practice-problems/tree/master/0633-sum-of-square-numbers) |
 | [0680-valid-palindrome-ii](https://github.com/NirobDas29/practice-problems/tree/master/0680-valid-palindrome-ii) |
 | [0977-squares-of-a-sorted-array](https://github.com/NirobDas29/practice-problems/tree/master/0977-squares-of-a-sorted-array) |
+| [3884-first-matching-character-from-both-ends](https://github.com/NirobDas29/practice-problems_leetcode/tree/master/3884-first-matching-character-from-both-ends) |
 ## Binary Search
 |  |
 | ------- |
@@ -146,6 +147,7 @@ Here the codes that I practice and solved problems in different online judge.
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/NirobDas29/practice-problems_leetcode/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1021-remove-outermost-parentheses](https://github.com/NirobDas29/practice-problems/tree/master/1021-remove-outermost-parentheses) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/NirobDas29/practice-problems_leetcode/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [3884-first-matching-character-from-both-ends](https://github.com/NirobDas29/practice-problems_leetcode/tree/master/3884-first-matching-character-from-both-ends) |
 ## Recursion
 |  |
 | ------- |
