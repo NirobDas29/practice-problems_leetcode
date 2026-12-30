@@ -151,6 +151,7 @@ Here the codes that I practice and solved problems in different online judge.
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/NirobDas29/practice-problems_leetcode/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1544-make-the-string-great](https://github.com/NirobDas29/practice-problems_leetcode/tree/master/1544-make-the-string-great) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/NirobDas29/practice-problems_leetcode/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [2696-minimum-string-length-after-removing-substrings](https://github.com/NirobDas29/practice-problems_leetcode/tree/master/2696-minimum-string-length-after-removing-substrings) |
 | [3884-first-matching-character-from-both-ends](https://github.com/NirobDas29/practice-problems_leetcode/tree/master/3884-first-matching-character-from-both-ends) |
 ## Recursion
 |  |
@@ -209,6 +210,7 @@ Here the codes that I practice and solved problems in different online judge.
 | [1021-remove-outermost-parentheses](https://github.com/NirobDas29/practice-problems/tree/master/1021-remove-outermost-parentheses) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/NirobDas29/practice-problems_leetcode/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1544-make-the-string-great](https://github.com/NirobDas29/practice-problems_leetcode/tree/master/1544-make-the-string-great) |
+| [2696-minimum-string-length-after-removing-substrings](https://github.com/NirobDas29/practice-problems_leetcode/tree/master/2696-minimum-string-length-after-removing-substrings) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -274,6 +276,7 @@ Here the codes that I practice and solved problems in different online judge.
 | ------- |
 | [0844-backspace-string-compare](https://github.com/NirobDas29/practice-problems_leetcode/tree/master/0844-backspace-string-compare) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/NirobDas29/practice-problems_leetcode/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [2696-minimum-string-length-after-removing-substrings](https://github.com/NirobDas29/practice-problems_leetcode/tree/master/2696-minimum-string-length-after-removing-substrings) |
 ## Monotonic Stack
 |  |
 | ------- |
